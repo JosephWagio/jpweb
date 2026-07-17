@@ -1,11 +1,8 @@
-import { useState } from "react";
 import "./Header.css";
 import Logo from "../../assets/Logo.png";
-import HeaderImg from "../../assets/header_img.png";
+import HeroShowcase from "../../assets/hero-showcase.png";
 
 const Header = () => {
-  const [loading, setLoading] = useState(true); // Track video load state
-
   return (
     <div className="header">
       <div className="header__logo">
@@ -97,23 +94,11 @@ const Header = () => {
 
         <div className="header__content-image">
           <div className="header__image-container">
-            {loading && (
-              <div className="header__video-loader">
-                <div className="spinner"></div>
-                <p>Loading video...</p>
-              </div>
-            )}
-
-            <div className="video-responsive">
-              <iframe
-                src="https://drive.google.com/file/d/1EHmiFVjiyBUeRx6VNX5SPTaSeWEYPu39/preview"
-                allow="autoplay"
-                style={{ border: "none", display: loading ? "none" : "block" }}
-                onLoad={() => setLoading(false)} // Hide loader when iframe loads
-                className="header__video-iframe"
-              ></iframe>
-            </div>
-
+            <img
+              src={HeroShowcase}
+              alt="JP WEB Digital Ecosystem Platform"
+              className="header__image"
+            />
             <div className="header__image-glow"></div>
           </div>
         </div>

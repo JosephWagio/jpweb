@@ -328,46 +328,7 @@
   animation: pulse 3s ease-in-out infinite;
 }
 
-.header__video-loader {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: black;
-  font-size: 14px;
-}
 
-.spinner {
-  width: 40px;
-  height: 40px;
-  border: 4px solid rgba(255, 255, 255, 0.3);
-  border-top-color: black;
-  border-radius: 50%;
-  animation: spin 1s infinite linear;
-  margin-bottom: 8px;
-}
-
-.video-responsive {
-  width: 100%;
-}
-
-.header__video-iframe {
-  width: 640px;
-  height: 360px;
-}
-
-/* Optional: adjust loader text on smaller screens */
-@media (max-width: 600px) {
-  .header__video-loader p {
-    font-size: 14px;
-  }
-}
-
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
 
 /* Animations */
 @keyframes float {
@@ -611,11 +572,6 @@
   .header__image-container {
     width: 100%;
   }
-
-  .header__video-iframe {
-    width: 100%;
-    height: 204px;
-  }
 }
 
 @media (max-width: 375px) {
@@ -666,11 +622,6 @@
   .header__content-image,
   .header__image-container {
     width: 100%;
-  }
-
-  .header__video-iframe {
-    width: 100%;
-    height: 250px;
   }
 }
 
@@ -746,11 +697,6 @@
   .header__content-image,
   .header__image-container {
     width: 100%;
-  }
-
-  .header__video-iframe {
-    width: 100%;
-    height: 204px;
   }
 }
 
