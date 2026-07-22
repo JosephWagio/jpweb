@@ -1,33 +1,76 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-NG">
 
 <head>
   <meta charset="UTF-8" />
   <link rel="icon" href="/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JP WEB</title>
+  <meta name="theme-color" content="#fbfbfb" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="description" content="JP Web connects websites, CRM, payments and operations into dependable systems that help growing Nigerian businesses move faster with less admin." />
+  <meta property="og:title" content="Business Systems & Automation Nigeria | JP Web" />
+  <meta property="og:description" content="Connect your website, CRM, payments and operations into one dependable digital system." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_NG" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Business Systems & Automation Nigeria | JP Web" />
+  <meta name="twitter:description" content="One clear system. Less business chaos." />
+  <link rel="preload" href="/fonts/general-sans-400.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/satoshi-500.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/src/assets/hero-operations-cockpit-640.webp" as="image" type="image/webp" fetchpriority="high" media="(max-width: 900px)" />
+  <link rel="preload" href="/src/assets/hero-operations-cockpit-v2.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width: 901px)" />
+  <title>Business Systems & Automation Nigeria | JP Web</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "JP Web",
+      "description": "Connected websites, CRM, payments, automation and operational reporting for growing Nigerian businesses.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Nigeria"
+      },
+      "email": "jpweb2025@gmail.com",
+      "serviceType": [
+        "Website systems",
+        "CRM integration",
+        "Payment integration",
+        "Workflow automation",
+        "Operational reporting"
+      ]
+    }
+  </script>
   <!-- Meta Pixel Code -->
   <script>
-    !function (f, b, e, v, n, t, s) {
-      if (f.fbq) return; n = f.fbq = function () {
-        n.callMethod ?
-          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+    (() => {
+      let loaded = false;
+      const loadPixel = () => {
+        if (loaded) return;
+        loaded = true;
+        !function (f, b, e, v, n, t, s) {
+          if (f.fbq) return; n = f.fbq = function () {
+            n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+          };
+          if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+          n.queue = []; t = b.createElement(e); t.async = !0;
+          t.src = v; s = b.getElementsByTagName(e)[0];
+          s.parentNode.insertBefore(t, s)
+        }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '1454139499338000');
+        fbq('track', 'PageView');
       };
-      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-      n.queue = []; t = b.createElement(e); t.async = !0;
-      t.src = v; s = b.getElementsByTagName(e)[0];
-      s.parentNode.insertBefore(t, s)
-    }(window, document, 'script',
-      'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', '1454139499338000');
-    fbq('track', 'PageView');
+      ['pointerdown', 'keydown', 'touchstart'].forEach((event) =>
+        window.addEventListener(event, loadPixel, { once: true, passive: true })
+      );
+      window.setTimeout(loadPixel, 8000);
+    })();
   </script>
   <!-- End Meta Pixel Code -->
 </head>
 
 <body>
   <noscript>
-    <img height="1" width="1" src="https://www.facebook.com/tr?id=1454139499338000&ev=PageView&noscript=1" />
+    <img height="1" width="1" src="https://www.facebook.com/tr?id=1454139499338000&ev=PageView&noscript=1" alt="" />
   </noscript>
 
   <div id="root"></div>
